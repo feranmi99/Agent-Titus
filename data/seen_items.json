@@ -1,7 +1,7 @@
 {
   "version": 1,
   "seeded": true,
-  "updated_at": "2026-12-18T23:27:20.543898+00:00",
+  "updated_at": "2026-12-19T02:33:11.536548+00:00",
   "items": {
     "reddit:t3_1xqjgbv": 1794094330.807773,
     "reddit:t3_1xqhh3p": 1794094330.807773,
@@ -3556,6 +3556,17 @@
     "gtrends:US:mizzou basketball": 1797636440.5438154,
     "gtrends:US:florida basketball": 1797636440.5438154,
     "d9606d1c426d97ad3dd24c678ca3bb869a27433f": 1797636440.543823,
-    "e1ab08b7d00cf67dca3e34472c5207a9400b0177": 1797636440.543823
+    "e1ab08b7d00cf67dca3e34472c5207a9400b0177": 1797636440.543823,
+    "65828d1e2a29002630ff9e59438930b1c37f6dbb": 1797647591.536459,
+    "993030f88fe3e45dd56f96e480191464d4fcbd12": 1797647591.536459,
+    "gtrends:US:sylvester stallone": 1797647591.536459,
+    "gtrends:US:knicks score": 1797647591.536459,
+    "gtrends:US:nocturne episodes": 1797647591.536459,
+    "gtrends:US:hugh jackman": 1797647591.536459,
+    "gtrends:US:unaccustomed earth netflix": 1797647591.536459,
+    "gtrends:US:islanders vs golden knights": 1797647591.536459,
+    "gtrends:US:lee beebe jr": 1797647591.536459,
+    "gtrends:US:shai gilgeous-alexander": 1797647591.536459,
+    "gtrends:US:landman season 3": 1797647591.536459
   }
 }
