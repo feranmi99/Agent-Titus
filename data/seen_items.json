@@ -1,7 +1,7 @@
 {
   "version": 1,
   "seeded": true,
-  "updated_at": "2026-12-24T07:09:17.163996+00:00",
+  "updated_at": "2026-12-24T14:55:30.330541+00:00",
   "items": {
     "reddit:t3_1xqjgbv": 1794094330.807773,
     "reddit:t3_1xqhh3p": 1794094330.807773,
@@ -3933,6 +3933,22 @@
     "gtrends:US:anthropic claude opus 5.6": 1798096157.1639082,
     "gtrends:US:darius acuff": 1798096157.1639082,
     "4371527b4fed271c9e70c22e83cd7c62cd2b2a28": 1798096157.1639209,
-    "6b22a97fe92ce026e3976aa5a74f2ca37daab762": 1798096157.1639209
+    "6b22a97fe92ce026e3976aa5a74f2ca37daab762": 1798096157.1639209,
+    "7a87748ebbe792fa6aa4868ebb4bf5031402eb5d": 1798124130.3304198,
+    "a3e5aa62dd407ec641322bed5f8d5555e806e8f0": 1798124130.3304198,
+    "94f43e7b39c481338608fe1f592918c28b09ec44": 1798124130.3304198,
+    "02afdf8fb4a0753d5f29a67c933dce866add6d90": 1798124130.3304198,
+    "e8062cd7b14e603350e302223a09a63e477a778c": 1798124130.3304198,
+    "48eb3b4ba3c29732c53f73b54311cc0c138814d7": 1798124130.3304198,
+    "bc2928e1d5bca4d206273a7f61a007c12ff7d6af": 1798124130.3304198,
+    "gtrends:US:500000 scratch off sold before christmas": 1798124130.3304198,
+    "gtrends:US:kelly ripa": 1798124130.3304198,
+    "gtrends:US:horacio beamonte": 1798124130.3304198,
+    "gtrends:US:ageing": 1798124130.3304198,
+    "gtrends:US:mortgage rates": 1798124130.3304198,
+    "gtrends:US:surf adaptado": 1798124130.3304198,
+    "gtrends:US:gen x": 1798124130.3304198,
+    "gtrends:US:india vs sri lanka": 1798124130.3304198,
+    "gtrends:US:powerball numbers": 1798124130.3304198
   }
 }
